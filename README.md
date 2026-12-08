@@ -1,8 +1,8 @@
 # One-Shot TypeScript Prompt Formula
 
-[![make.fun](https://make.fun/badge/bounty/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351)](https://make.fun/bounty/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351)
-[![owner](https://make.fun/badge/owner/bede328)](https://github.com/bede328)
-[![repo](https://make.fun/badge/repo/bede328/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351)](https://github.com/bede328/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351)
+[![make.fun · u-gabrieldo-one-shot-typescript-prompt-formula-7166b351](https://make.fun/badge/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351.svg)](https://make.fun/bounty/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351?utm_source=github&utm_medium=readme&utm_campaign=u-gabrieldo-one-shot-typescript-prompt-formula-7166b351)
+[![rank](https://make.fun/badge/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351/bede328/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351/rank.svg)](https://make.fun/bounty/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gabrieldo-one-shot-typescript-prompt-formula-7166b351)
+[![reward](https://make.fun/badge/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351/bede328/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351/reward.svg)](https://make.fun/bounty/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351?utm_source=github&utm_medium=readme&utm_campaign=u-gabrieldo-one-shot-typescript-prompt-formula-7166b351)
 
 One-shot TypeScript prompt formula: strict types, explicit errors, tests, and a green-gate proof loop — paste it into any AI coding agent.
 
